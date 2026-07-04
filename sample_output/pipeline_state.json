@@ -1,0 +1,281 @@
+{
+  "images_dir": "./images",
+  "user_prompt": "Cinematic event reel, slow and emotional, warm tones",
+  "max_retries": 3,
+  "video_intent": {
+    "pacing": "slow",
+    "visual_style": "cinematic",
+    "caption_tone": "emotional",
+    "transition_preference": "dissolve",
+    "colour_mood": "warm",
+    "additional_notes": "event themed"
+  },
+  "image_analyses": [
+    {
+      "filename": "AHD_6008.jpg",
+      "description": "A woman in vibrant traditional Indian wedding attire, adorned with gold jewelry, looks down with a serene smile.",
+      "setting": "Outdoor, bright natural light with a soft green background.",
+      "mood": "Joyful, serene, elegant, traditional.",
+      "people_count": 1,
+      "dominant_colours": [
+        "red",
+        "gold",
+        "green"
+      ],
+      "shot_type": "medium",
+      "relevance_score": 0.9,
+      "selected": true
+    },
+    {
+      "filename": "AHD_6020.jpg",
+      "description": "A groom in traditional attire places a necklace on his smiling bride during an outdoor Indian wedding ceremony.",
+      "setting": "Outdoor wedding ceremony in a garden setting",
+      "mood": "Joyful, traditional, intimate, warm",
+      "people_count": 2,
+      "dominant_colours": [
+        "red",
+        "gold",
+        "white"
+      ],
+      "shot_type": "medium",
+      "relevance_score": 0.9,
+      "selected": true
+    },
+    {
+      "filename": "AHD_6024.jpg",
+      "description": "A smiling bride in a red and gold saree sits as the groom, in a white kurta and pink turban, ties a necklace around her neck during an outdoor Indian wedding ceremony.",
+      "setting": "Outdoor wedding venue with decorated tents",
+      "mood": "Joyful",
+      "people_count": 2,
+      "dominant_colours": [
+        "Red",
+        "Gold",
+        "White"
+      ],
+      "shot_type": "medium",
+      "relevance_score": 0.95,
+      "selected": true
+    },
+    {
+      "filename": "AHD_6052.jpg",
+      "description": "A smiling Indian couple in traditional wedding attire sits together, with the groom gently adjusting the bride's necklace.",
+      "setting": "Outdoor wedding ceremony with decorative elements in the background",
+      "mood": "Joyful, loving, intimate, celebratory",
+      "people_count": 2,
+      "dominant_colours": [
+        "red",
+        "gold",
+        "white"
+      ],
+      "shot_type": "medium",
+      "relevance_score": 0.95,
+      "selected": true
+    },
+    {
+      "filename": "AHD_6065.jpg",
+      "description": "A smiling Indian bride and groom in traditional attire share an intimate moment during their outdoor wedding ceremony, with the groom adjusting the bride's necklace.",
+      "setting": "Outdoor wedding venue with a decorated canopy",
+      "mood": "Joyful, loving, tender",
+      "people_count": 2,
+      "dominant_colours": [
+        "red",
+        "gold",
+        "white"
+      ],
+      "shot_type": "medium",
+      "relevance_score": 0.9,
+      "selected": true
+    },
+    {
+      "filename": "AHD_6076.jpg",
+      "description": "A bride and groom in traditional Indian wedding attire are seated, with the groom gently adjusting the bride's necklace during a ceremony.",
+      "setting": "Outdoor wedding venue with a grassy lawn",
+      "mood": "Joyful, intimate, celebratory, warm",
+      "people_count": 2,
+      "dominant_colours": [
+        "Red",
+        "Gold",
+        "Green"
+      ],
+      "shot_type": "medium",
+      "relevance_score": 0.95,
+      "selected": true
+    },
+    {
+      "filename": "AHD_6106.jpg",
+      "description": "An older woman in a green sari performs a ritual on the feet of a smiling bride in a red sari, with another woman standing in the background.",
+      "setting": "Outdoor wedding ceremony area",
+      "mood": "Joyful, traditional, intimate",
+      "people_count": 3,
+      "dominant_colours": [
+        "red",
+        "green",
+        "gold"
+      ],
+      "shot_type": "medium",
+      "relevance_score": 0.9,
+      "selected": true
+    },
+    {
+      "filename": "AHD_6142.jpg",
+      "description": "A joyful Indian bride and groom in traditional red and gold attire are seated during an outdoor wedding ceremony, surrounded by women assisting them.",
+      "setting": "Outdoor wedding venue with a ceremonial setup on a white platform",
+      "mood": "Joyful, traditional, celebratory, warm",
+      "people_count": 6,
+      "dominant_colours": [
+        "Red",
+        "Gold",
+        "White"
+      ],
+      "shot_type": "medium",
+      "relevance_score": 0.9,
+      "selected": true
+    },
+    {
+      "filename": "AHD_6148.jpg",
+      "description": "A smiling Indian bride and groom participate in a traditional wedding ceremony, seated outdoors with family members around them.",
+      "setting": "Outdoor wedding venue",
+      "mood": "Joyful, traditional, celebratory",
+      "people_count": 5,
+      "dominant_colours": [
+        "red",
+        "gold",
+        "white"
+      ],
+      "shot_type": "medium",
+      "relevance_score": 0.95,
+      "selected": true
+    },
+    {
+      "filename": "AHD_6157.jpg",
+      "description": "A smiling bride and groom in traditional Indian attire are seated on ornate chairs during an outdoor wedding ceremony, with two women standing behind them.",
+      "setting": "Outdoor wedding venue",
+      "mood": "Joyful and traditional",
+      "people_count": 4,
+      "dominant_colours": [
+        "red",
+        "gold",
+        "white"
+      ],
+      "shot_type": "medium",
+      "relevance_score": 0.9,
+      "selected": true
+    }
+  ],
+  "selected_images": [
+    "AHD_6024.jpg",
+    "AHD_6052.jpg",
+    "AHD_6076.jpg",
+    "AHD_6148.jpg",
+    "AHD_6008.jpg",
+    "AHD_6020.jpg",
+    "AHD_6065.jpg",
+    "AHD_6106.jpg",
+    "AHD_6142.jpg",
+    "AHD_6157.jpg"
+  ],
+  "storyboard": {
+    "title": "A Sacred Union",
+    "total_duration_frames": 1350,
+    "scenes": [
+      {
+        "scene_number": 1,
+        "image_filename": "AHD_6008.jpg",
+        "duration_frames": 150,
+        "caption": "the quiet anticipation",
+        "transition_in": "dissolve",
+        "animation": "zoom_in",
+        "mood_note": "Establish a reflective, elegant tone. Focus on the bride's inner peace before the ceremony."
+      },
+      {
+        "scene_number": 2,
+        "image_filename": "AHD_6020.jpg",
+        "duration_frames": 150,
+        "caption": "a tender beginning",
+        "transition_in": "dissolve",
+        "animation": "zoom_in",
+        "mood_note": "Introduce the couple and their first intimate ceremonial act."
+      },
+      {
+        "scene_number": 3,
+        "image_filename": "AHD_6024.jpg",
+        "duration_frames": 120,
+        "caption": "sacred vows",
+        "transition_in": "dissolve",
+        "animation": "pan_left",
+        "mood_note": "A slightly different angle of the necklace ritual, emphasizing the detail and intimacy."
+      },
+      {
+        "scene_number": 4,
+        "image_filename": "AHD_6052.jpg",
+        "duration_frames": 120,
+        "caption": "moments of grace",
+        "transition_in": "dissolve",
+        "animation": "zoom_in",
+        "mood_note": "Show the couple's natural affection and comfort with each other."
+      },
+      {
+        "scene_number": 5,
+        "image_filename": "AHD_6065.jpg",
+        "duration_frames": 120,
+        "caption": "their journey unfolds",
+        "transition_in": "dissolve",
+        "animation": "pan_right",
+        "mood_note": "Continue the theme of intimacy and gentle care between the couple."
+      },
+      {
+        "scene_number": 6,
+        "image_filename": "AHD_6076.jpg",
+        "duration_frames": 150,
+        "caption": "hearts intertwined",
+        "transition_in": "dissolve",
+        "animation": "zoom_in",
+        "mood_note": "A more settled, profound moment of connection between the couple."
+      },
+      {
+        "scene_number": 7,
+        "image_filename": "AHD_6106.jpg",
+        "duration_frames": 150,
+        "caption": "generations of love",
+        "transition_in": "dissolve",
+        "animation": "zoom_in",
+        "mood_note": "Broaden the scope to include traditional family rituals, adding cultural depth."
+      },
+      {
+        "scene_number": 8,
+        "image_filename": "AHD_6142.jpg",
+        "duration_frames": 120,
+        "caption": "a loving embrace",
+        "transition_in": "dissolve",
+        "animation": "pan_left",
+        "mood_note": "Show the community and family support around the couple."
+      },
+      {
+        "scene_number": 9,
+        "image_filename": "AHD_6148.jpg",
+        "duration_frames": 120,
+        "caption": "celebrating their union",
+        "transition_in": "dissolve",
+        "animation": "zoom_in",
+        "mood_note": "A wider shot of the couple within the ceremonial setting, showing shared joy."
+      },
+      {
+        "scene_number": 10,
+        "image_filename": "AHD_6157.jpg",
+        "duration_frames": 150,
+        "caption": "forever begins here",
+        "transition_in": "dissolve",
+        "animation": "zoom_in",
+        "mood_note": "A final shot of the couple, settled and content, signifying the completion of the ceremony and the start of their life together."
+      }
+    ],
+    "narrative_arc": "A cinematic journey through the tender moments and sacred traditions of a wedding, culminating in the serene union of two souls."
+  },
+  "script_path": "C:\\Users\\Kaveri Koli\\Downloads\\fotoowl-pipeline\\fotoowl-pipeline\\remotion\\src\\Video.tsx",
+  "compile_success": true,
+  "compile_error": null,
+  "retry_count": 0,
+  "render_status": "pending",
+  "pipeline_error": null,
+  "remotion_script": "[see sample_output/script.tsx \u2014 7615 chars]"
+}

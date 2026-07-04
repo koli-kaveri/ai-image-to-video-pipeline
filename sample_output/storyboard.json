@@ -1,0 +1,97 @@
+{
+  "title": "A Sacred Union",
+  "total_duration_frames": 1350,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "image_filename": "AHD_6008.jpg",
+      "duration_frames": 150,
+      "caption": "the quiet anticipation",
+      "transition_in": "dissolve",
+      "animation": "zoom_in",
+      "mood_note": "Establish a reflective, elegant tone. Focus on the bride's inner peace before the ceremony."
+    },
+    {
+      "scene_number": 2,
+      "image_filename": "AHD_6020.jpg",
+      "duration_frames": 150,
+      "caption": "a tender beginning",
+      "transition_in": "dissolve",
+      "animation": "zoom_in",
+      "mood_note": "Introduce the couple and their first intimate ceremonial act."
+    },
+    {
+      "scene_number": 3,
+      "image_filename": "AHD_6024.jpg",
+      "duration_frames": 120,
+      "caption": "sacred vows",
+      "transition_in": "dissolve",
+      "animation": "pan_left",
+      "mood_note": "A slightly different angle of the necklace ritual, emphasizing the detail and intimacy."
+    },
+    {
+      "scene_number": 4,
+      "image_filename": "AHD_6052.jpg",
+      "duration_frames": 120,
+      "caption": "moments of grace",
+      "transition_in": "dissolve",
+      "animation": "zoom_in",
+      "mood_note": "Show the couple's natural affection and comfort with each other."
+    },
+    {
+      "scene_number": 5,
+      "image_filename": "AHD_6065.jpg",
+      "duration_frames": 120,
+      "caption": "their journey unfolds",
+      "transition_in": "dissolve",
+      "animation": "pan_right",
+      "mood_note": "Continue the theme of intimacy and gentle care between the couple."
+    },
+    {
+      "scene_number": 6,
+      "image_filename": "AHD_6076.jpg",
+      "duration_frames": 150,
+      "caption": "hearts intertwined",
+      "transition_in": "dissolve",
+      "animation": "zoom_in",
+      "mood_note": "A more settled, profound moment of connection between the couple."
+    },
+    {
+      "scene_number": 7,
+      "image_filename": "AHD_6106.jpg",
+      "duration_frames": 150,
+      "caption": "generations of love",
+      "transition_in": "dissolve",
+      "animation": "zoom_in",
+      "mood_note": "Broaden the scope to include traditional family rituals, adding cultural depth."
+    },
+    {
+      "scene_number": 8,
+      "image_filename": "AHD_6142.jpg",
+      "duration_frames": 120,
+      "caption": "a loving embrace",
+      "transition_in": "dissolve",
+      "animation": "pan_left",
+      "mood_note": "Show the community and family support around the couple."
+    },
+    {
+      "scene_number": 9,
+      "image_filename": "AHD_6148.jpg",
+      "duration_frames": 120,
+      "caption": "celebrating their union",
+      "transition_in": "dissolve",
+      "animation": "zoom_in",
+      "mood_note": "A wider shot of the couple within the ceremonial setting, showing shared joy."
+    },
+    {
+      "scene_number": 10,
+      "image_filename": "AHD_6157.jpg",
+      "duration_frames": 150,
+      "caption": "forever begins here",
+      "transition_in": "dissolve",
+      "animation": "zoom_in",
+      "mood_note": "A final shot of the couple, settled and content, signifying the completion of the ceremony and the start of their life together."
+    }
+  ],
+  "narrative_arc": "A cinematic journey through the tender moments and sacred traditions of a wedding, culminating in the serene union of two souls."
+}

@@ -1,0 +1,21 @@
+{
+  "name": "fotoowl-video",
+  "version": "1.0.0",
+  "description": "FotoOwl generated video composition",
+  "scripts": {
+    "start": "npx remotion studio src/index.ts",
+    "render": "npx remotion render src/index.ts FotoOwlVideo --output ../output/fotoowl_reel.mp4",
+    "typecheck": "npx tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.285",
+    "@remotion/cli": "^4.0.285"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.3.0"
+  }
+}
